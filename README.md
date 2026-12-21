@@ -23,6 +23,8 @@ A larger e-commerce application with a Next.js storefront and admin console in f
 `C#` · `ASP.NET Core` · `Entity Framework Core` · `SQL Server` · `HTML` · `CSS` · `JavaScript` · `Git & GitHub`
 
 
+I also hold a basic C++ certificate from Iran's Technical and Vocational Training Organization (2023).
+
 ## Currently
 
 I'm looking for a remote or hybrid junior development role where I can turn this project experience into professional experience. I speak fluent English.
