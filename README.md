@@ -22,7 +22,7 @@ A larger e-commerce application with a Next.js storefront and admin console in f
 
 `C#` · `ASP.NET Core` · `Entity Framework Core` · `SQL Server` · `HTML` · `CSS` · `JavaScript` · `Git & GitHub`
 
-I'm also practising C++ through small console projects, since it's part of my university coursework.
+C++ is part of my university coursework, and I hold a certificate in it.
 
 ## Currently
 
