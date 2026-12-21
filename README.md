@@ -1,4 +1,4 @@
-# Hi, I'm Mehrdad Hasanati 👋
+# Hi, I'm Mehrdad Hasanati
 
 **Full-Stack .NET Developer — C# & ASP.NET Core** · Isfahan, Iran · Open to remote work
 
@@ -6,13 +6,13 @@ I hold an associate degree in Computer Software from the National Skills Univers
 
 ## What I've built
 
-### 📰 [News Website](https://github.com/mehrdad991/news-website) — ASP.NET Core MVC, EF Core, SQL Server
+### [News Website](https://github.com/mehrdad991/news-website) — ASP.NET Core MVC, EF Core, SQL Server
 
 A news publishing site I built as a personal project: an admin dashboard for publishing and editing articles, categories, search across titles and content, comments, related articles, and cookie authentication with BCrypt password hashing. A fresh clone runs with one double-click and fills an empty database with sample articles, so you can see it working right away.
 
 ![News website home page](https://raw.githubusercontent.com/mehrdad991/news-website/main/docs/screenshots/home.png)
 
-### 🛒 [Aurelia Commerce](https://github.com/mehrdad991/aurelia-commerce) — ASP.NET Core Web API, Next.js, SQL Server
+### [Aurelia Commerce](https://github.com/mehrdad991/aurelia-commerce) — ASP.NET Core Web API, Next.js, SQL Server
 
 A larger e-commerce application with a Next.js storefront and admin console in front of an ASP.NET Core API: catalog, cart, checkout with a mock payment gateway, order tracking, and role-based admin sections for products, inventory, orders and content. I built this project with the help of AI coding tools.
 
@@ -25,6 +25,6 @@ A larger e-commerce application with a Next.js storefront and admin console in f
 
 ## Currently
 
-I'm looking for a remote or hybrid junior development role where I can turn this project experience into professional experience. I speak fluent English, so working with an international team is no problem.
+I'm looking for a remote or hybrid junior development role where I can turn this project experience into professional experience. I speak fluent English.
 
-📫 [LinkedIn](https://www.linkedin.com/in/mehrdad-hasanati/) · mehrdad.hasanati@gmail.com
+[LinkedIn](https://www.linkedin.com/in/mehrdad-hasanati/) · mehrdad.hasanati@gmail.com
