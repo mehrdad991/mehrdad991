@@ -22,7 +22,6 @@ A larger e-commerce application with a Next.js storefront and admin console in f
 
 `C#` · `ASP.NET Core` · `Entity Framework Core` · `SQL Server` · `HTML` · `CSS` · `JavaScript` · `Git & GitHub`
 
-C++ is part of my university coursework, and I hold a certificate in it.
 
 ## Currently
 
