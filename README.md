@@ -2,7 +2,7 @@
 
 **Full-Stack .NET Developer — C# & ASP.NET Core** · Isfahan, Iran · Open to remote work
 
-I hold an associate degree in Computer Software from the National Skills University in Kashan, and I'm now continuing in the same field at bachelor's level. I build complete web applications and work comfortably across the whole stack, from database design and server-side logic to the user interface.
+I hold an associate degree in Computer Software from the National Skills University in Kashan, and I'm now continuing in the same field at bachelor's level. I work with C# and ASP.NET Core, SQL Server, and HTML, CSS and JavaScript.
 
 ## What I've built
 
